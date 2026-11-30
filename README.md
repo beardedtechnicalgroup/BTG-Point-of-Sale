@@ -2,7 +2,7 @@
 
 # BTG Point-of-Sale
 
-**100% Offline-First, Zero-Subscription Point of Sale (POS) System for Windows, Android & iPad Tills with Kitchen Display & Back Office.**
+**100% Offline-First, Zero-Subscription Point of Sale (POS) System for Windows, & Android Tills with Kitchen Display & Back Office.**
 
 [![Platform](https://img.shields.io/badge/Platform-v1.0%20%E2%80%A2%20Windows%2010/11-0ea5e9?style=for-the-badge)](#system-requirements)
 [![License Model](https://img.shields.io/badge/License-Perpetual%20%28Zero%20Subscription%29-10b981?style=for-the-badge)](https://beardedtechnicalgroup.ca/apps/btg-point-of-sale.html)
