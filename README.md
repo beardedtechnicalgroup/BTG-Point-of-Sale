@@ -32,7 +32,7 @@ Stop paying monthly rent on your own cash register. Most cloud POS platforms cha
 
 At $1,499.99 for a permanent license, RetailPOS pays for itself in under 9 months and gives you:
 
-1. Zero Recurring Fees & Complete Ownership: One payment covers your Back Office, Windows tills, Android/iPad tablet tills, and Kitchen Display—forever. Your database lives on your own office PC with automatic daily backups.
+1. Zero Recurring Fees & Complete Ownership: One payment covers your Back Office, Windows tills, Android tablet tills, and Kitchen Display—forever. Your database lives on your own office PC with automatic daily backups.
 
 2. 100% Offline-First Reliability: Every till and tablet keeps a full local copy of your catalogue, prices, icons, branding, and logins. If the internet or office PC goes down, your counter never stops selling and syncs automatically without double-counting.
 
