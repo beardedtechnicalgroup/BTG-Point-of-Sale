@@ -116,7 +116,7 @@ Press **Email receipt** on the till to email the last completed sale's receipt (
 ### Logo & Branding
 In **Back Office → Settings → Logo & branding** (admin only), upload a custom logo (auto-shrunk to ≤1200 px PNG, optional white-background transparency), display it in the till's bottom-right panel and/or as a subtle full-screen watermark (2–40% strength), and toggle light-silhouette mode for dark till themes. Changes sync to tills within ~15 seconds and persist offline.
 
-### Tablets (Android & iPad) & Camera Label Scanning
+### Tablets (Android) & Camera Label Scanning
 The till and kitchen display also run on Android and iPad tablets using an offline-first JavaScript engine (see `tablet/README.md`).
 * **Camera Scan (📷):** Supports standard barcode scanning (`BarcodeDetector`) and offline visual label recognition (`label_sig`) for products without barcodes.
 * **Train Label:** Administrators and Managers can train labels for existing products or create new products with captured labels directly from a tablet.
@@ -145,3 +145,4 @@ In **Back Office → Settings → Database backup & restore** (admin only):
 * **Barcode Scanner:** Any USB, Bluetooth, or 2.4 GHz HID keyboard-mode scanner.
 * **Receipt Printer:** Any ESC/POS thermal printer installed in Windows (leave printer name blank for default) or network ESC/POS printer for tablets.
 * **Cash Drawer:** Connected to the receipt printer's RJ11/RJ12 drawer kick port; opens automatically on cash sales and manager *No Sale*.
+* **Note: As time goes on we will be looking to implement Ipad Connectivity as well. We just are not setup for Apple Development as of yet, but we will update as we go in the future.
